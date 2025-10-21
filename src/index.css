@@ -1,0 +1,88 @@
+body {
+  font-family: sans-serif;
+  margin: 0;
+  background-color: #f9f9f9;
+  /* background-color: #010101; */
+  padding: 40px;
+}
+
+
+/* ====== 🔄 СБРОС БАЗОВЫХ СТИЛЕЙ ====== */
+
+/* 1. Убираем все стандартные отступы, паддинги и рамки */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 2. Настраиваем шрифт по умолчанию */
+html,
+body {
+  height: 100%;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: #f9f9f9;
+  /* можешь заменить на свой фон */
+  color: #000;
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 3. Убираем оформление ссылок */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* 4. Убираем стили для списков */
+ul,
+ol {
+  list-style: none;
+}
+
+/* 5. Убираем рамки у кнопок и делаем курсор */
+button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font: inherit;
+  color: inherit;
+}
+
+/* 6. Обнуляем изображения */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* 7. Настраиваем типографику */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}
+
+/* 8. Корректно сбрасываем формы */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+/* 9. Настройка для React root */
+#root {
+  isolation: isolate;
+  min-height: 100vh;
+}
